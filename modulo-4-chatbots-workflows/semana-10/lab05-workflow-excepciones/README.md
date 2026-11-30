@@ -1,7 +1,6 @@
 # Laboratorio 5 — Workflow con manejo de excepciones
 
-**Curso:** INF320 — Automatización de Procesos de Negocios  
-**Grupo:** 6 (Líder: Corina Pérez)  
+**Curso:** INF320 — Automatización de Procesos de Negocios   
 **Estudiante:** Dalis Sanchez  
 **Caso de Estudio:** Click & Go (Plataforma de comercio electrónico de ventas flash)  
 **Proceso:** Gestión de Devoluciones y Reembolsos de Pedidos  
