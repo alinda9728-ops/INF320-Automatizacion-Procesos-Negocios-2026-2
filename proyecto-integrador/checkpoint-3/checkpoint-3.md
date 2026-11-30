@@ -12,10 +12,10 @@ El asistente virtual fue construido desde cero en **Landbot** iniciando en el bl
 3. **Hablar con un agente:** Redirige al usuario a un mensaje de escalado con un agente humano de soporte de *Click & Go* dentro de la misma conversación.
 
 ## 2. Capturas de Pantalla / Evidencias
-* **Diagrama general del flujo en Landbot:** `![Flujo Landbot Click & Go](...)`
-* **Prueba Intent 1 — Consulta de pedido (`1621`):** `![Prueba estado de pedido](...)`
-* **Prueba Intent 2 — Información de Producto y retorno al menú:** `![Prueba información de producto](...)`
-* **Prueba Intent 3 — Escalado a agente humano:** `![Prueba hablar con un agente](...)`
+* **Diagrama general del flujo en Landbot:** `![Flujo Landbot Click & Go](flujo-landbot.png)`
+* **Prueba Intent 1 — Consulta de pedido (`1621`):** `![Prueba estado de pedido](prueba1.png)`
+* **Prueba Intent 2 — Información de Producto y retorno al menú:** `![Prueba información de producto](prueba-2.png)`
+* **Prueba Intent 3 — Escalado a agente humano:** `![Prueba hablar con un agente](prueba-3.png)`
 
 ## 3. Casos de Prueba Ejecutados
 
