@@ -8,7 +8,7 @@
 
 ## 1. Evidencia de la Integración (Zapier)
 
-![Flujo de Integración Lab 04](./Flujo-lab4-integracion.png)
+![Flujo de Integración Lab 04](/Flujo-lab4-integracion.png)
 
 ---
 
