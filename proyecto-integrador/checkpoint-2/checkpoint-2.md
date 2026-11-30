@@ -29,7 +29,7 @@ El prototipo automatiza la recepción, el registro estructurado y la confirmaci�
 
 ## 2. Diagrama del flujo implementado
 
-*Describe o adjunta el flujo (captura de la herramienta no-code):*
+*Descripción no-code):*
 
 ```text
 TRIGGER: Google Forms ("New Form Response" — Solicitud de Devolución - Click & Go)
@@ -39,9 +39,9 @@ PASO 1: Crea una nueva fila con los datos del formulario ← Herramienta: Google
   │
   ▼
 PASO 2: Envía correo de confirmación al cliente ← Herramienta: Gmail ("Send Email").
+```
 
 ---
-
 
 ## 3. Evidencia de Funcionamiento
 - **Flujo en Zapier:** 
