@@ -38,13 +38,14 @@ TRIGGER: Google Forms ("New Form Response" — Solicitud de Devolución - Click 
 PASO 1: Crea una nueva fila con los datos del formulario ← Herramienta: Google Sheets ("Create Spreadsheet Row")
   │
   ▼
-PASO 2: Envía correo de confirmación al cliente ← Herramienta: Gmail ("Send Email")
+PASO 2: Envía correo de confirmación al cliente ← Herramienta: Gmail ("Send Email").
 
 ---
 
-## 3. Evidencia de Funcionamiento
-- **Flujo en Zapier:** *(Inserta aquí tu captura del Zap activo, por ejemplo `./evidencia-zapier-checkpoint2.png` o referencia a la captura del Lab 04).
 
+## 3. Evidencia de Funcionamiento
+- **Flujo en Zapier:** 
+![Flujo de Integración Lab 04](Flujo-lab4-integracion.png)
 ---
 
 ## 4. Herramientas y Servicios Conectados
