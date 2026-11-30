@@ -44,7 +44,8 @@ PASO 2: Envía correo de confirmación al cliente ← Herramienta: Gmail ("Send 
 ---
 
 ## 3. Evidencia de Funcionamiento
-- **Flujo en Zapier:** 
+- **Flujo en Zapier:**
+- --
 ![Flujo de Integración Lab 04](Flujo-lab4-integracion.png)
 ---
 
