@@ -1,7 +1,6 @@
 # Laboratorio 4 — Integración funcional de dos o más servicios
 
-**Curso:** INF320 — Automatización de Procesos de Negocios  
-**Grupo:** 6 (Líder: Corina Pérez)  
+**Curso:** INF320 — Automatización de Procesos de Negocios   
 **Estudiante:** Dalis Sanchez  
 **Caso de Estudio:** Click & Go (Plataforma de comercio electrónico de ventas flash)  
 **Proceso Automatizado:** Gestión de Devoluciones y Reembolsos de Pedidos  
