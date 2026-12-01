@@ -45,9 +45,9 @@ Se creó el formulario **`Trigger - Solicitud / Oferta Flash Click & Go`** y se 
 
 ![Captura del Trigger y Workflow](evidencia-2.png)
 
-*(Opcional: si subes ambas capturas del flujo y de los envíos, coloca aquí la segunda imagen:)*
 
-![Captura de Ejecución y Envíos](evidencias0-03.png)
+
+![Captura de Ejecución y Envíos](evidencia0-03.png)
 
 ---
 
@@ -57,4 +57,4 @@ Se diseñó el correo **`Seguimiento Oferta Flash - Click & Go`** integrando:
 * **Contenido relevante y CTA claro:** Invitación directa a revisar el estado de la solicitud y aprovechar las ofertas flash mediante el enlace *Ver ofertas flash en Click & Go*.
 * **Pie de página legal:** Dirección física de la empresa en Ciudad de Panamá y enlace para cancelar suscripción o gestionar preferencias.
 
-![Captura del Email Configurado](evidencias-final.png)
+![Captura del Email Configurado](evidencia-final.png)
