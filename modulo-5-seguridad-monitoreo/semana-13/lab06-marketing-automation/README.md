@@ -43,7 +43,7 @@ Se configuró el segmento activo **`Segmento Click & Go - Clientes últimos 30 d
 ### 3.2. Trigger y Workflow Automatizado
 Se creó el formulario **`Trigger - Solicitud / Oferta Flash Click & Go`** y se vinculó con el flujo automatizado **`Enviar correo luego del envío de formularios`**, verificando su activación y ejecución tras una prueba real con el contacto **`dalis sanchez`**.
 
-![Captura del Trigger y Workflow](evidencias/02-trigger-workflow.png)
+![Captura del Trigger y Workflow](evidencias-2.png)
 
 *(Opcional: si subes ambas capturas del flujo y de los envíos, coloca aquí la segunda imagen:)*
 
