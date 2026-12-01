@@ -36,7 +36,7 @@ La implementación de esta campaña automatizada en **HubSpot CRM** responde a t
 ### 3.1. Segmentación de Audiencia
 Se configuró el segmento activo **`Segmento Click & Go - Clientes últimos 30 días`** aplicando el filtro `Fecha de creación es Últimos 30 días` para agrupar los contactos incorporados recientemente al CRM.
 
-![Captura de Segmentación](evidencias/01-segmentacion.png)
+![Captura de Segmentación](evidemcia-01.png)
 
 ---
 
